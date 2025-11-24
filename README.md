@@ -16,3 +16,9 @@ Tampilan Bill
 <img width="1919" height="1012" alt="Screenshot 2025-11-25 020620" src="https://github.com/user-attachments/assets/75ce51f8-2732-46b2-8c22-8f796f1196fe" />
 Tampilan Bill bila ingin di cetak
 <img width="1919" height="1023" alt="Screenshot 2025-11-25 020630" src="https://github.com/user-attachments/assets/144c44d8-9258-4c45-8abd-695a5775f4f6" />
+Tampilan CRUD API menggunakan Bruno
+<img width="1919" height="1079" alt="Screenshot 2025-11-25 013334" src="https://github.com/user-attachments/assets/16c508d4-3f08-4d38-8b8a-9882b5c202bc" />
+Tampilan Setelah di rubah
+<img width="1920" height="1080" alt="Screenshot 2025-11-25 013409" src="https://github.com/user-attachments/assets/5dea1f1b-2822-4a01-9630-914135dcd367" />
+Tampilan Pada Xampp
+<img width="1919" height="1079" alt="Screenshot 2025-11-25 013427" src="https://github.com/user-attachments/assets/9c9f1121-cc0b-4188-a6ca-31ef9a8893dc" />
