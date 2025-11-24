@@ -1,0 +1,24 @@
+meta {
+  name: update_data
+  type: http
+  seq: 1
+}
+
+post {
+  url: localhost/uts_sweetserenade/order_process.php
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  nama_pelanggan: vania
+  id_menu: 109
+  jumlah: 1
+  total_harga: 43000
+  tanggal: 2025-11-24
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
